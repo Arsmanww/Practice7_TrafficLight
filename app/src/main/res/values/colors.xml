@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="yellowColor">#FFFF00</color>
+    <color name="greenColor">#FF00FF00</color>
+    <color name="redColor">#FF0000</color>
+
+    <color name="grayColor">#FF888888</color>
+    <color name="defaultButtonColor">#FF6200EE</color>
+
+    <integer name="timer_duration_ms">60000</integer>
+    <integer name="timer_tick_ms">1000</integer>
+</resources>
